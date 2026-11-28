@@ -1,0 +1,14 @@
+name = "Riesel"
+version = "0.1.0"
+defaultTargets = ["Riesel"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0-rc4"
+
+[[lean_lib]]
+name = "Riesel"

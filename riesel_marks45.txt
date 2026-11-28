@@ -1,0 +1,47 @@
+; merged from tmp_seed45.txt: L5+t16 R3+t7
+; 45 states.
+S      1 R f1_0     | 1 R H
+f1_0   0 R f1_1     | 0 L f1_2
+f1_1   0 R f1_2     | 0 R f1_0
+f1_2   1 L f1_2     | 1 R f1_3
+f1_3   0 R f9_0     | 1 R f1_1
+f9_0   1 R f9_1     | 0 L f9_0
+f9_1   1 L f9_1     | 0 R f9_2
+f9_2   1 R f9_3     | 1 R f9_2
+f9_3   1 L f9_0     | 0 R f9_4
+f9_4   0 R f9_1     | 0 R t23
+H      0 R t0       | 0 R R1
+R1     0 R R2       | 1 R R1
+R2     1 R R3       | 1 R R2
+R3     1 L L1       | 1 L t22
+L1     0 L L2       | 1 L L1
+L2     0 L L3       | 1 L L2
+L3     0 R L5       | 1 R L4
+L4     1 R H        | ---
+L5     0 R H        | 1 L L5
+W1     0 L W2       | 0 L W1
+W2     0 L W2       | 1 R W3
+W3     1 R W4       | ---
+W4     1 L X        | ---
+X      0 L Dm       | 1 L X
+D0     1 L D1       | 0 R ret
+D1     1 L D2       | 0 R ret
+D2     1 L D3       | 0 R ret
+D3     1 L Dm       | 0 R ret
+ret    0 R S        | 1 R ret
+t0     0 R t11      | 1 R t3
+t3     0 R W3       | 1 R t4
+t4     0 L L5       | 1 R t6
+t6     0 L W1       | 0 L R3
+t9     1 R t0       | 0 L t9
+t11    1 R t11      | 0 R t12
+t12    1 R t13      | 1 R t12
+t13    0 L t14      | 0 L t20
+t14    1 L t15      | 1 L t14
+t15    1 L L5       | 0 L t23
+t20    1 L t21      | 1 L t20
+t21    0 L t22      | 0 L t9
+t22    0 R t0       | 0 L t22
+t23    1 R t24      | 1 L t23
+t24    1 R t3       | 1 R t24
+Dm     ---          | 1 L D0
